@@ -45,3 +45,6 @@ const recipeSchema = new mongoose.Schema({
   await newRecipe.save();
   res.status(201).json({"message":"Recipe Added!",Recipe:newRecipe});
 })`
+
+## MongoDB Cluster:
+### ![image](https://github.com/user-attachments/assets/157d5c15-63ac-49fb-8b66-4e33a96b68f3)

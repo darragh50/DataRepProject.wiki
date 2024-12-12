@@ -4,6 +4,6 @@
 
 ## Follow the relative links below for your needs:
 ### [Installation ](https://github.com/darragh50/DataRepProject/wiki/Installation)
-### 
+### [Using the App](https://github.com/darragh50/DataRepProject/wiki/Getting-Started-with-the-App)
  
 
